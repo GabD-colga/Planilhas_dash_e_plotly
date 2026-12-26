@@ -45,7 +45,7 @@ pip install -r requirements.txt
 ## Como executar
 
 ```bash
-python app.py
+python "planilhas_com_plotly(V2).py"
 ```
 
 Depois, acesse `http://127.0.0.1:8050` no navegador.
@@ -54,17 +54,20 @@ Depois, acesse `http://127.0.0.1:8050` no navegador.
 
 ```text
 Planilhas_dash_e_plotly/
-├── app.py
+├── script/
 ├── requirements.txt
 ├── data/
+        raw/
+            seu_arquivo.csv
 └── README.md
 ```
+
 ## Separação dos scripts
  planilhas_com_dash.py -- Adaptação da atividade original que fiz com google notebook;
 
  planilhas_com_plotly.py -- Primeira versão da atividade, na qual tinha como ojetivo usar as funções basicas do plotly;
 
- planilhas_com_dash(V2).py -- Segunda versão da atividade, revisei o projeto e tentei utilizar mais das funções HTML básicas, também utilizei callbacks e comecei a entender melhor suas interações, utilizei filtros por gênero e preço para aprender melhor a filtrar, realizei revisão no tratamento dos dados, processo no qual deixei a desejar anteriormente;
+ planilhas_com_plotly(V2).py -- Segunda versão da atividade, revisei o projeto e tentei utilizar mais das funções HTML básicas, também utilizei callbacks e comecei a entender melhor suas interações, utilizei filtros por gênero e preço para aprender melhor a filtrar, realizei revisão no tratamento dos dados, processo no qual deixei a desejar anteriormente;
 
 ## NOTAS PARA APRIMORAR E ERROS
 -- Praticar mais as interações entre os callbacks e interações do dcc, para melhor aplicação futura;
